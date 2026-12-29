@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+  <!-- Minimalist pressed wildflower & leaf study for calm empty states -->
+  <circle cx="60" cy="60" r="46" fill="#F2EDE3"/>
+  <path d="M60 96 C60 76, 58 58, 60 36" stroke="#6B7A5D" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M59 72 C44 68, 36 58, 37 49 C48 51, 56 60, 59 72 Z" fill="#DCE5DA" stroke="#6B7A5D" stroke-width="1.2"/>
+  <path d="M61 64 C74 59, 82 50, 81 41 C71 44, 64 52, 61 64 Z" fill="#E6EDE5" stroke="#6B7A5D" stroke-width="1.2"/>
+  <path d="M59 48 C50 42, 46 34, 49 27 C56 31, 60 39, 59 48 Z" fill="#E6EDE5" stroke="#6B7A5D" stroke-width="1.15"/>
+  <path d="M61 48 C70 42, 74 34, 71 27 C64 31, 60 39, 61 48 Z" fill="#DCE5DA" stroke="#6B7A5D" stroke-width="1.15"/>
+  <circle cx="60" cy="28" r="4.5" fill="#EDE0D1" stroke="#B08E70" stroke-width="1.1"/>
+  <circle cx="60" cy="28" r="1.4" fill="#B08E70"/>
+  <path d="M43 96 H77" stroke="#DDD4C3" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

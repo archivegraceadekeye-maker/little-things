@@ -1,0 +1,15 @@
+# Keep personal backups, exports, credentials & temp files OUT of GitHub
+*.json
+!manifest.webmanifest
+little-things-backup-*.json
+little-things-journal-*.md
+.env
+.env.*
+*.pem
+*.p8
+*.key
+.DS_Store
+Thumbs.db
+
+# Keep the old local design prototype out of the live public app repo
+prototype/
